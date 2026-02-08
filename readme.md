@@ -14,6 +14,8 @@ This repository contains implementations and analysis of two fundamental algorit
 ├── hash_table_chaining.py    # Part 2: Hash table implementation + benchmarks
 ├── report.md                 # Detailed theoretical analysis and discussion
 └── README.md                 # This file
+└── screenshots               # Working Screenshots
+
 ```
 
 ## How to Run
